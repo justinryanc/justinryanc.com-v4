@@ -1,0 +1,60 @@
+baseURL = "https://justinryanc.com/"
+title = "Justin Ryan Chambers"
+theme = "PaperMod"
+
+[params]
+enableRobotsTXT = true
+mainSections = ["posts"]
+ShowReadingTime = true
+ShowPostNavLinks = true
+ShowShareButtons = true
+ShowRssButtonInSectionTermList = true
+
+[[menus.main]]
+name = "Posts"
+url = "/posts/"
+weight = 1
+
+[[menus.main]]
+name = "Tags"
+url = "/tags/"
+weight = 2
+
+[[menus.main]]
+name = "Photos"
+url = "https://photos.justinryanc.com/"
+weight = 3
+
+[[menus.main]]
+name = "Resume"
+url = "/resume"
+weight = 4
+
+[[menus.main]]
+name = "Search"
+url = "/search/"
+weight = 5
+
+[params.homeInfoParams]
+Title = "Hi, I'm Justin"
+Content = '''
+Husband. Father. Grandfather.\
+IT pro by day. Photography, church tech and piano for fun.
+
+*"I can do all things through Christ."* (Phil. 4:13)
+'''
+
+[[params.socialIcons]]
+name = "facebook"
+url = "https://www.facebook.com/spaceysine"
+
+[[params.socialIcons]]
+name = "linkedin"
+url = "https://www.linkedin.com/in/justinryanc"
+
+[[params.socialIcons]]
+name = "github"
+url = "https://www.github.com/justinryanc"
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
