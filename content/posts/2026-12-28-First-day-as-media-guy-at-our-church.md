@@ -1,6 +1,6 @@
 +++
 date = '2026-12-28T20:30:45-05:00'
-draft = true
+draft = false
 title = 'First day as media guy at our church'
 tags = ['church', 'media guy']
 +++
