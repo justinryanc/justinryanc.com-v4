@@ -1,9 +1,10 @@
 baseURL = "https://justinryanc.com/"
 title = "Justin Ryan Chambers"
 theme = "PaperMod"
+enableRobotsTXT = true
+enableEmoji = true
 
 [params]
-enableRobotsTXT = true
 mainSections = ["posts"]
 ShowReadingTime = true
 ShowPostNavLinks = true
@@ -21,25 +22,30 @@ url = "/tags/"
 weight = 2
 
 [[menus.main]]
+name = "About"
+url = "/about"
+weight = 3
+
+[[menus.main]]
 name = "Photos"
 url = "https://photos.justinryanc.com/"
-weight = 3
+weight = 4
 
 [[menus.main]]
 name = "Resume"
 url = "/resume"
-weight = 4
+weight = 5
 
 [[menus.main]]
 name = "Search"
 url = "/search/"
-weight = 5
+weight = 6
 
 [params.homeInfoParams]
 Title = "Hi, I'm Justin"
 Content = '''
-Husband. Father. Grandfather.\
-IT pro by day. Photography, church tech and piano for fun.
+Follower of Christ. Husband. Father. Grandfather.\
+Cloud Engineer, photographer and church tech, learning piano.
 
 *"I can do all things through Christ."* (Phil. 4:13)
 '''
@@ -56,5 +62,11 @@ url = "https://www.linkedin.com/in/justinryanc"
 name = "github"
 url = "https://www.github.com/justinryanc"
 
+[params.footer]
+text = "Views here are my own and don't represent any other persons or organizations."
+
 [outputs]
 home = ["HTML", "RSS", "JSON"]
+
+[frontmatter]
+date = [':filename', ':default']
